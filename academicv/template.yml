@@ -1,0 +1,180 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/roaldarbol/academicv/main/cv.typ.schema.json
+
+# Document settings
+settings:
+  font-heading: "Libertinus Serif"
+  font-body: "Libertinus Serif"
+  fontsize: 10pt
+  spacing-section: 14pt
+  spacing-entry: 0.1em
+  spacing-element: 3pt
+  spacing-line: 5pt
+  color-hyperlink: rgb(50, 120, 180)
+  page:
+    paper: "us-letter"
+    # numbering: "1 / 1"
+    number-align: "center"
+    margin: 3cm
+
+# Personal information
+personal:
+  name: Benoit Louy
+  titles:
+    - Principal Software Engineer
+  location:
+    city: New York, NY
+    country: USA
+  contact:
+    email: benoit.louy@fastmail.com
+    phone: "718-406-7261"
+  profiles:
+    - network: GitHub
+      username: benoitlouy
+      url: https://github.com/benoitlouy
+    - network: LinkedIn
+      username: benoitlouy
+      url: https://linkedin.com/in/benoitlouy
+
+# Section definitions and content
+sections:
+  - key: personal
+    layout: header
+    show: true
+    include: ["titles", "location", "contact"]
+
+  - key: statement
+    layout: prose
+    title: Professional Summary
+    show: true
+    entries:
+      - I am a skilled software engineer with more than 15 years of experience in software development. My expertise lies in designing and building data pipelines and developer tooling for large organizations. I possess strong object-oriented and functional programming skills in languages such as Java, Scala, and Python. I am a fast learner who adapts quickly to new environments, codebases, and architectures.
+
+  - key: experience
+    layout: timeline
+    primary-element: ["institution"]
+    secondary-element: ["title"]
+    tertiary-element: ["description"]
+    title: Professional Experience
+    show: true
+    entries:
+      - institution: The Walt Disney Company
+        title: Principal Software Engineer
+        start-date: 2019
+        end-date: Present
+        description: |
+          Member of the streaming data platform team.
+          Established best practices and standards for using asynchronous message delivery within the company.
+          Operated and maintained a schema registry used by over 50 different teams. Built release processes, ensuring the validity of the models stored in the registry.
+          Intiated and lead the development of a suite of code generation tools for Scala, Java and Python.
+      - institution: NBC Universal
+        title: Principal Data Engineer
+        start-date: 2017
+        end-date: 2019
+        description: |
+          Member of the AdSmart team.
+          Designed and built several components of an internal tool used to forecast, plan and optimize TV advertising campaigns.
+          Built ETL jobs to process cable box viewership data coming from several data providers.
+          Built jobs to create viewership reports and worked on the platform web API.
+          Championed Scala and Apache Spark best practices within the team.
+      - institution: On Deck Capital
+        title: Principal Software Engineer
+        start-date: 2013
+        end-date: 2017
+        description: |
+          Member of the international development team. Designed and developed the OnDeck platform for Canada and Australia. Created new software components and ported existing applications to support new markets, different regulations and different data providers.
+          Designed and developed the engine allowing OnDeck to automatically collect data and underwrite loans in a few seconds. Worked with many third party data providers to integrate their APIs in OnDeck decision engine. Collaborated with credit analysts to integrate their credit models in the engine.
+          Developed software components to allow OnDeck data scientists to make their credit models available as web services and ready to be used in a production environment.
+      - institution: 27/7 Real Media
+        title: Senior Software Engineer
+        start-date: 2008
+        end-date: 2013
+        description: |
+          Lead engineer on ACME, a configuration management system used to configure and distribute configuration to hundreds of application instances across multiple datacenters.
+          Lead engineer on the backend of the real time bidding platform Zap Trader. Designed and developed a modular and scalable architecture capable of supporting multiple exchanges and can create fully customizable reports.
+          Member of the Open AdStream ad server backend team. Worked on solving software performance issues. Fully reengineered the Open AdStream segmentation algorithm.
+
+  - key: education
+    layout: timeline
+    primary-element: ["institution"]
+    secondary-element: ["title"]
+    title: Education
+    show: true
+    entries:
+      - institution: EPITA
+        location: Paris, France
+        title: Master of Science in Computer Science, Software Engineering
+        start-date: 2003
+        end-date: 2008
+
+  - key: publications
+    layout: numbered-list
+    title: Publications
+    show: false
+    entries:
+      - "*Doe, J.*, Smith, A., & Johnson, B. (2023). Attention-based Transformers for Multi-modal Sensing in Autonomous Systems. In *Proceedings of the International Conference on Machine Learning* (ICML 2023)."
+
+      - "Wang, L., *Doe, J.*, & Chen, H. (2022). Efficient Transfer Learning Methods for Low-Resource NLP Tasks. *Journal of Artificial Intelligence Research*, 73, 1420-1445."
+
+      - "*Doe, J.* & Martinez, S. (2020). A Novel Approach to Uncertainty Estimation in Deep Reinforcement Learning. In *Advances in Neural Information Processing Systems* (NeurIPS 2020)."
+
+      # - "Thompson, R., *Doe, J.*, & Kumar, P. (2019). Robust Policy Optimization for Real-world Robotics Applications. In *Proceedings of the International Conference on Robotics and Automation* (ICRA 2019)."
+
+  - key: teaching
+    layout: timeline
+    primary-element: ["title", "institution"]
+    secondary-element: ["professors"]
+    tertiary-element: ["description"]
+    title: Teaching Experience
+    show: false
+    entries:
+      - institution: Stanford University
+        title: Advanced Machine Learning
+        professors: ["Prof. Sarah Johnson"]
+        start-date: 2018
+        end-date: 2019
+        description: |
+          Teaching assistant for graduate-level course. Led weekly discussion sections, created homework assignments, and held office hours for a class of 120 students.
+      - institution: Stanford University
+        title: Introduction to Artificial Intelligence
+        professors: ["Prof. Michael Brown", "Prof. Lisa Chen"]
+        start-date: 2017
+        end-date: 2018
+        description: |
+          Teaching assistant for undergraduate course. Developed programming assignments and grading rubrics. Received Teaching Excellence Award based on student evaluations.
+      - institution: MIT OpenCourseWare
+        title: Python for Data Science
+        start-date: 2016
+        description: |
+          Created and recorded a series of online tutorials covering Python programming for data analysis and machine learning applications. Course has been accessed by over 50,000 students worldwide.
+
+  - key: awards
+    layout: timeline
+    primary-element: ["title", "institution"]
+    tertiary-element: ["description"]
+    title: Honors & Awards
+    show: false
+    entries:
+      - institution: Association for Computing Machinery (ACM)
+        title: Rising Star in Artificial Intelligence
+        start-date: 2022
+        description: |
+          Annual award recognizing early-career researchers with exceptional contributions to the field of artificial intelligence.
+      - institution: NeurIPS
+        title: Best Paper Award
+        start-date: 2020
+        description: |
+          Awarded for our paper "A Novel Approach to Uncertainty Estimation in Deep Reinforcement Learning."
+      - institution: Stanford University
+        title: Outstanding Doctoral Dissertation
+        start-date: 2019
+        description: |
+          Awarded for dissertation "Advancing Reinforcement Learning for Real-world Applications."
+      - institution: Stanford Computer Science Department
+        title: Teaching Excellence Award
+        start-date: 2018
+      - institution: National Science Foundation
+        title: Graduate Research Fellowship
+        start-date: 2015
+        end-date: 2018
+        description: |
+          Three-year fellowship funding doctoral research in computer science.
