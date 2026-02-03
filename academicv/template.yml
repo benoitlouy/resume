@@ -12,9 +12,9 @@ settings:
   color-hyperlink: rgb(50, 120, 180)
   page:
     paper: "us-letter"
-    # numbering: "1 / 1"
+    numbering: "1 / 1"
     number-align: "center"
-    margin: 3cm
+    margin: 2cm
 
 # Personal information
 personal:
@@ -47,7 +47,7 @@ sections:
     title: Professional Summary
     show: true
     entries:
-      - I am a skilled software engineer with more than 15 years of experience in software development. My expertise lies in designing and building data pipelines and developer tooling for large organizations. I possess strong object-oriented and functional programming skills in languages such as Java, Scala, and Python. I am a fast learner who adapts quickly to new environments, codebases, and architectures.
+      - I am a skilled software engineer with more than 15 years of experience in software development. My expertise lies in designing and building data pipelines, libraries and developer tooling. I possess strong object-oriented and functional programming skills in languages such as Java, Scala, and Python. I have strong oral and written communication skills and have experience writing technical documentation. I am a fast learner who adapts quickly to new environments, codebases, and architectures.
 
   - key: experience
     layout: timeline
@@ -65,7 +65,7 @@ sections:
           Member of the streaming data platform team.
           Established best practices and standards for using asynchronous message delivery within the company.
           Operated and maintained a schema registry used by over 50 different teams. Built release processes, ensuring the validity of the models stored in the registry.
-          Intiated and lead the development of a suite of code generation tools for Scala, Java and Python.
+          Intiated and led the development of a suite of code generation tools for Scala, Java and Python.
       - institution: NBC Universal
         title: Principal Data Engineer
         start-date: 2017
@@ -89,14 +89,15 @@ sections:
         start-date: 2008
         end-date: 2013
         description: |
-          Lead engineer on ACME, a configuration management system used to configure and distribute configuration to hundreds of application instances across multiple datacenters.
-          Lead engineer on the backend of the real time bidding platform Zap Trader. Designed and developed a modular and scalable architecture capable of supporting multiple exchanges and can create fully customizable reports.
+          Lead engineer on ACME, a configuration management system used to configure and distribute configuration to hundreds of application instances across multiple data centers.
+          Lead engineer on the backend of the real time bidding platform Zap Trader. Designed and developed a modular and scalable architecture capable of supporting multiple exchanges and creating fully customizable reports.
           Member of the Open AdStream ad server backend team. Worked on solving software performance issues. Fully reengineered the Open AdStream segmentation algorithm.
 
   - key: education
     layout: timeline
     primary-element: ["institution"]
     secondary-element: ["title"]
+    tertiary-element: ["description"]
     title: Education
     show: true
     entries:
@@ -105,6 +106,8 @@ sections:
         title: Master of Science in Computer Science, Software Engineering
         start-date: 2003
         end-date: 2008
+        description: |
+          5-year program
 
   - key: publications
     layout: numbered-list
