@@ -4,10 +4,10 @@
 settings:
   font-heading: "Libertinus Serif"
   font-body: "Libertinus Serif"
-  fontsize: 10pt
-  spacing-section: 14pt
-  spacing-entry: 0.1em
-  spacing-element: 3pt
+  fontsize: 12pt
+  spacing-section: 20pt
+  spacing-entry: 0.3em
+  spacing-element: 5pt
   spacing-line: 5pt
   color-hyperlink: rgb(50, 120, 180)
   page:
@@ -20,10 +20,10 @@ settings:
 personal:
   name: Benoit Louy
   titles:
-    - Principal Software Engineer
-  location:
-    city: New York, NY
-    country: USA
+    - Principal Software Engineer - New York, NY, USA
+  # location:
+  #   city: New York, NY
+  #   country: USA
   contact:
     email: benoit.louy@fastmail.com
     phone: "718-406-7261"
@@ -47,7 +47,20 @@ sections:
     title: Professional Summary
     show: true
     entries:
-      - I am a skilled software engineer with more than 15 years of experience in software development. My expertise lies in designing and building data pipelines, libraries and developer tooling. I possess strong object-oriented and functional programming skills in languages such as Java, Scala, and Python. I have strong oral and written communication skills and have experience writing technical documentation. I am a fast learner who adapts quickly to new environments, codebases, and architectures.
+      - Principal Software Engineer with 15+ years designing scalable backend services and data platforms. Subject matter expert in schema management, code generation tooling, and asynchronous messaging systems. Led initiatives serving 50+ engineering teams at Disney, built real-time loan underwriting systems at OnDeck, and architected AdTech platforms at NBC Universal. Deep expertise in Scala, Java, and Python with a focus on functional programming and distributed systems.
+
+      # - I am a skilled software engineer with more than 15 years of experience in software development. My expertise lies in designing and building backend services and data pipelines. I possess strong object-oriented and functional programming skills in languages such as Java, Scala, and Python. I have strong oral and written communication skills and have experience writing technical documentation. I am a fast learner who adapts quickly to new environments, codebases, technologies and architectures.
+
+  - key: skills
+    layout: prose
+    show: true
+    title: Technical Skills
+    entries: |
+      - Languages: Java, Scala, Python
+      - Cloud & Infrastructure: AWS, Terraform, Docker, Kubernetes
+      - Message Brokers/Streaming: Kafka, Kinesis, SNS/SQS
+      - Data Processing & Databases: Spark, Databricks, Postgres
+      - Tools & Frameworks: Smithy, Gradle, Maven, Sbt, Mill, http4s, Spring
 
   - key: experience
     layout: timeline
@@ -62,36 +75,43 @@ sections:
         start-date: 2019
         end-date: Present
         description: |
-          Member of the streaming data platform team.
-          Established best practices and standards for using asynchronous message delivery within the company.
-          Operated and maintained a schema registry used by over 50 different teams. Built release processes, ensuring the validity of the models stored in the registry.
-          Intiated and led the development of a suite of code generation tools for Scala, Java and Python.
+          - Technical leader of the streaming data platform team made out of 6 engineers.
+          - Established company-wide best practices and standards for asynchronous message delivery, adopted by 30+ engineering teams across Disney+ and Hulu.
+          - Operated and maintained a schema registry used by over 50+ teams. Built release processes, ensuring the validity of the models and surfacing potential breaking changes.
+          - Initiated and led the development of a multi-language code generation suite for Scala, Java and Python. The tools reduced the time to production of our users, enforcing the company serialization standards, ensuring compatibility between producers and consumers.
+          - Worked with the data engineering team to develop ETL jobs leveraging the schema registry and code generation, allowing users to effortlessly ingest their data into a datalake.
+
       - institution: NBC Universal
         title: Principal Data Engineer
         start-date: 2017
         end-date: 2019
         description: |
-          Member of the AdSmart team.
-          Designed and built several components of an internal tool used to forecast, plan and optimize TV advertising campaigns.
-          Built ETL jobs to process cable box viewership data coming from several data providers.
-          Built jobs to create viewership reports and worked on the platform web API.
-          Championed Scala and Apache Spark best practices within the team.
+          - Designed and built several components of the AdSmart platform used to forecast, plan and optimize TV advertising campaigns based on viewer data and demographic.
+          - Built ETL jobs to process cable box viewership data coming from several data providers.
+          - Built jobs to create viewership reports and worked on the platform web API.
+          - Translated optimization algorithms created by data scientists into production-ready code.
+          - Championed Scala and Apache Spark best practices within the team.
       - institution: On Deck Capital
         title: Principal Software Engineer
         start-date: 2013
         end-date: 2017
         description: |
-          Member of the international development team. Designed and developed the OnDeck platform for Canada and Australia. Created new software components and ported existing applications to support new markets, different regulations and different data providers.
-          Designed and developed the engine allowing OnDeck to automatically collect data and underwrite loans in a few seconds. Worked with many third party data providers to integrate their APIs in OnDeck decision engine. Collaborated with credit analysts to integrate their credit models in the engine.
-          Developed software components to allow OnDeck data scientists to make their credit models available as web services and ready to be used in a production environment.
+          - Led the technical aspect of the expansion of OnDeck to Canada and Australia.
+          - Created new software components and ported existing applications to support new markets, regulations, and data providers.
+          - Designed and built a real-time loan underwriting engine reducing decision time from several days to under 60 seconds.
+          - Integrated APIs from dozens of third-party data providers and collaborated with credit analysts on model implementation.
+          - Built software enabling data scientists to deploy credit models as production web services.
       - institution: 27/7 Real Media
         title: Senior Software Engineer
         start-date: 2008
         end-date: 2013
-        description: |
-          Lead engineer on ACME, a configuration management system used to configure and distribute configuration to hundreds of application instances across multiple data centers.
-          Lead engineer on the backend of the real time bidding platform Zap Trader. Designed and developed a modular and scalable architecture capable of supporting multiple exchanges and creating fully customizable reports.
-          Member of the Open AdStream ad server backend team. Worked on solving software performance issues. Fully reengineered the Open AdStream segmentation algorithm.
+        # description: |
+          # - Worked on several projects, including a configuration management system, the backend of a real time bidding advertising platform.
+
+        # extra: |
+        # Lead engineer on ACME, a configuration management system used to configure and distribute configuration to hundreds of application instances across multiple data centers.
+        #   Lead engineer on the backend of the real time bidding platform Zap Trader. Designed and developed a modular and scalable architecture capable of supporting multiple exchanges and creating fully customizable reports.
+        #   Member of the Open AdStream ad server backend team. Worked on solving software performance issues. Fully reengineered the Open AdStream segmentation algorithm.
 
   - key: education
     layout: timeline
