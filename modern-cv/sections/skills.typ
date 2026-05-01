@@ -1,0 +1,76 @@
+#import "@preview/modern-cv:0.10.0": *
+
+= Skills
+
+#resume-skill-item(
+  "Programming Languages",
+  (
+    "Java",
+    "Scala",
+    "Python",
+  ),
+)
+#resume-skill-item(
+  "Data Processing & Databases",
+  (
+    "Spark",
+    "Databricks",
+    "Postgres",
+    "neo4j",
+  )
+)
+#resume-skill-item(
+  "Message Brokers/Streaming",
+  (
+    "Kinesis",
+    "Kafka",
+    "SNS",
+    "SQS",
+  ),
+)#resume-skill-item(
+  "Cloud & Infrastructure",
+  (
+    "AWS",
+    "Terraform",
+    "Docker",
+    "Kubernetes",
+  )
+)
+
+// spacing fix, not needed if you use `resume-skill-grid`
+#block(below: 0.65em)
+#block(below: 0.65em)
+
+
+// An alternative way of list out your resume skills
+// #resume-skill-grid(
+//   categories-with-values: (
+//     "Programming Languages": (
+//       strong("C++"),
+//       strong("Python"),
+//       "Rust",
+//       "Java",
+//       "C#",
+//       "JavaScript",
+//       "TypeScript",
+//     ),
+//     "Spoken Languages": (
+//       strong("English"),
+//       "Spanish",
+//       "Greek",
+//     ),
+//     "Programs": (
+//       strong("Excel"),
+//       "Word",
+//       "Powerpoint",
+//       "Visual Studio",
+//       "git",
+//       "Zed"
+//     ),
+//     "Really Really Long Long Long Category": (
+//       "Thing 1",
+//       "Thing 2",
+//       "Thing 3"
+//     )
+//   ),
+// )
